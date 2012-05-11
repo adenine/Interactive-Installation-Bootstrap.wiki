@@ -37,3 +37,10 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Change them...
     $ systemsetup -setallowpowerbuttontosleepcomputer off
     $ systemsetup -setrestartpowerfailure on    
+
+## Auto-Login
+#### Check...
+    $ defaults read /Library/Preferences/com.apple.loginwindow
+#### Set
+    $ defaults write /Library/Preferences/com.apple.loginwindow "autoLoginUser" 'username'
+
