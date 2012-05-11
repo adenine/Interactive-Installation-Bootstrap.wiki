@@ -44,3 +44,11 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Set
     $ defaults write /Library/Preferences/com.apple.loginwindow "autoLoginUser" 'username'
 
+## Start-Up Items
+#### Check...
+    $ osascript -e 'tell application "System Events" to get the name of every login item'
+#### Add 
+    $ osascript -e 'tell application "System Events" to make login item at end with properties {path:"/path/to/itemname", hidden:false}' 
+#### Delete
+    $ osascript -e 'tell application "System Events" to delete login item "itemname"' 
+
