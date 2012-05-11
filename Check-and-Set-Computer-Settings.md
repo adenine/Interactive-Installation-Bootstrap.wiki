@@ -58,3 +58,9 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Turn on
     $ defaults write com.google.Keystone.Agent checkInterval 18000
 
+## Crash Reporting
+#### Turn off
+    $ defaults write com.apple.CrashReporter DialogType none
+#### Turn on
+    $ defaults write com.apple.CrashReporter DialogType crashreport
+
