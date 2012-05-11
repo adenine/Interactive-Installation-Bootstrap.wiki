@@ -52,3 +52,9 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Delete
     $ osascript -e 'tell application "System Events" to delete login item "itemname"' 
 
+## Chrome Auto-Update
+#### Turn off
+    $ defaults write com.google.Keystone.Agent checkInterval 0
+#### Turn on
+    $ defaults write com.google.Keystone.Agent checkInterval 18000
+
