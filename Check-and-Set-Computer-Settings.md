@@ -64,3 +64,7 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Turn on
     $ defaults write com.apple.CrashReporter DialogType crashreport
 
+## Bluetooth
+#### Disable Discoverability 
+    $ defaults -currentHost write com.apple.Bluetooth DiscoverableState -bool no
+#### 
