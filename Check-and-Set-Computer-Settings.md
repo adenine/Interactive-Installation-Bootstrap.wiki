@@ -78,6 +78,7 @@ These are scripts that can be used to check if a machine is set up properly for 
     $ defaults write com.apple.dock autohide -bool true
     $ killall Dock
 
+<!--
 ## Disable Screensavers
 ## Network configuration
 ## Enable services (files sharing, etc.)
@@ -99,3 +100,4 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Disable Discoverability 
     $ defaults -currentHost write com.apple.Bluetooth DiscoverableState -bool no
 #### 
+-->
