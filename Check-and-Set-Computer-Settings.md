@@ -64,17 +64,17 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Turn on
     $ defaults write com.apple.CrashReporter DialogType crashreport
 
-## Bluetooth (Not working fully!!!)
-## Advanced: UNCHECK "Open Bluetooth Setup Assistant at startup when no input device is present (keyboard AND mouse)
-#### Disable Discoverability 
-    $ defaults -currentHost write com.apple.Bluetooth DiscoverableState -bool no
-#### 
-
 ## Disable Expose
 #### Check if it is disabled
     $ defaults read com.apple.dock mcx-expose-disabled
 #### Disable it 
     $ defaults write com.apple.dock mcx-expose-disabled -bool true
+    $ killall Dock
+
+#### Check it
+    $ defaults read com.apple.dock autohide
+#### Set it
+    $ defaults write com.apple.dock autohide -bool true
     $ killall Dock
 
 ## Disable Screensavers
@@ -88,4 +88,8 @@ These are scripts that can be used to check if a machine is set up properly for 
 ## Disable itunes update
 ## Disable dashboard
 ## Mission Control Settings
-
+## Bluetooth (Not working fully!!!)
+## Advanced: UNCHECK "Open Bluetooth Setup Assistant at startup when no input device is present (keyboard AND mouse)
+#### Disable Discoverability 
+    $ defaults -currentHost write com.apple.Bluetooth DiscoverableState -bool no
+#### 
