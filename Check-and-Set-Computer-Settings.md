@@ -71,6 +71,7 @@ These are scripts that can be used to check if a machine is set up properly for 
     $ defaults write com.apple.dock mcx-expose-disabled -bool true
     $ killall Dock
 
+## Hide dock
 #### Check it
     $ defaults read com.apple.dock autohide
 #### Set it
@@ -83,7 +84,7 @@ These are scripts that can be used to check if a machine is set up properly for 
 ## Power schedule
 ## Turn airport off / Setup network
 ## Set background image
-## Hide dock
+
 ## Turn off drives, servers, etc. from appearing on desktop
 ## Disable itunes update
 ## Disable dashboard
