@@ -64,7 +64,14 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Turn on
     $ defaults write com.apple.CrashReporter DialogType crashreport
 
-## Bluetooth
+## Bluetooth (Not working fully!!!)
 #### Disable Discoverability 
     $ defaults -currentHost write com.apple.Bluetooth DiscoverableState -bool no
 #### 
+
+## Disable Expose
+#### Check if it is disabled
+    $ defaults read com.apple.dock mcx-expose-disabled
+#### Disable it 
+    $ defaults write com.apple.dock mcx-expose-disabled -bool true
+    $ killall Dock
