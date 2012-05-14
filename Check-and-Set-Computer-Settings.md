@@ -87,5 +87,5 @@ These are scripts that can be used to check if a machine is set up properly for 
 ## Turn off drives, servers, etc. from appearing on desktop
 ## Disable itunes update
 ## Disable dashboard
-
+## Mission Control Settings
 
