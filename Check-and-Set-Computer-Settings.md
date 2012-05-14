@@ -84,8 +84,15 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Disable it
     $ defaults write com.apple.dashboard mcx-disabled -boolean YES
 
-<!--
 ## Disable Screensavers
+#### Check time setting
+    $ defaults -currentHost read com.apple.screensaver idleTime
+#### Disable (Set to Never)
+    $ defaults -currentHost write com.apple.screensaver idleTime 0
+
+<!--
+
+
 ## Network configuration
 ## Enable services (files sharing, etc.)
 #### SSH
