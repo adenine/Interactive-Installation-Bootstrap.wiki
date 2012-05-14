@@ -90,6 +90,13 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Disable (Set to Never)
     $ defaults -currentHost write com.apple.screensaver idleTime 0
 
+## Remote Login
+#### Check 
+    $ systemsetup -getremotelogin 
+#### Turn on
+    $ systemsetup -setremotelogin on
+
+
 <!--
 
 
