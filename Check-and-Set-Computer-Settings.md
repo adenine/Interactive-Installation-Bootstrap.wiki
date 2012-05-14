@@ -106,19 +106,13 @@ These are scripts that can be used to check if a machine is set up properly for 
 
 
 ## Network configuration
-## Enable services (files sharing, etc.)
-#### SSH
-    $ systemsetup setremotelogin on
-
 ## Power schedule
 ## Turn airport off / Setup network
 #### Network Setup
     $ networksetup -listallnetworkservices
-
 ## Set background image
 ## Turn off drives, servers, etc. from appearing on desktop
 ## Disable itunes update
-
 ## Mission Control Settings
 ## Bluetooth (Not working fully!!!)
 ## Advanced: UNCHECK "Open Bluetooth Setup Assistant at startup when no input device is present (keyboard AND mouse)
