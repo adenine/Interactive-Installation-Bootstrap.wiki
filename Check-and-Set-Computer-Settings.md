@@ -96,6 +96,11 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Turn on
     $ systemsetup -setremotelogin on
 
+## Apple Remote Management
+#### Check
+    $ systemsetup -getremoteappleevents 
+#### Turn on
+    $ systemsetup -setremoteappleevents on
 
 <!--
 
