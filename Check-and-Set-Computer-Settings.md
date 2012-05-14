@@ -78,6 +78,12 @@ These are scripts that can be used to check if a machine is set up properly for 
     $ defaults write com.apple.dock autohide -bool true
     $ killall Dock
 
+## Disable dashboard
+#### Check it
+    $ defaults read com.apple.dashboard mcx-disabled
+#### Disable it
+    $ defaults write com.apple.dashboard mcx-disabled -boolean YES
+
 <!--
 ## Disable Screensavers
 ## Network configuration
@@ -93,7 +99,7 @@ These are scripts that can be used to check if a machine is set up properly for 
 ## Set background image
 ## Turn off drives, servers, etc. from appearing on desktop
 ## Disable itunes update
-## Disable dashboard
+
 ## Mission Control Settings
 ## Bluetooth (Not working fully!!!)
 ## Advanced: UNCHECK "Open Bluetooth Setup Assistant at startup when no input device is present (keyboard AND mouse)
