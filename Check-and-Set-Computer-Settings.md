@@ -81,10 +81,15 @@ These are scripts that can be used to check if a machine is set up properly for 
 ## Disable Screensavers
 ## Network configuration
 ## Enable services (files sharing, etc.)
+#### SSH
+    $ systemsetup setremotelogin on
+
 ## Power schedule
 ## Turn airport off / Setup network
-## Set background image
+#### Network Setup
+    $ networksetup -listallnetworkservices
 
+## Set background image
 ## Turn off drives, servers, etc. from appearing on desktop
 ## Disable itunes update
 ## Disable dashboard
