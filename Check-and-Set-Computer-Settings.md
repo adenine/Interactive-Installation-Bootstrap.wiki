@@ -102,6 +102,12 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Turn on
     $ systemsetup -setremoteappleevents on
 
+## Turn off drives, servers, etc. from appearing on desktop
+#### Check
+    $ defaults read com.apple.finder ShowHardDrivesOnDesktop
+#### Make them hidden
+    $ defaults write com.apple.finder ShowHardDrivesOnDesktop -bool NO
+
 <!--
 
 
@@ -111,7 +117,7 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Network Setup
     $ networksetup -listallnetworkservices
 ## Set background image
-## Turn off drives, servers, etc. from appearing on desktop
+
 ## Disable itunes update
 ## Mission Control Settings
 ## Bluetooth (Not working fully!!!)
