@@ -106,9 +106,12 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Check
     $ defaults read com.apple.finder ShowHardDrivesOnDesktop
     $ defaults read com.apple.finder ShowRemovableMediaOnDesktop
+    $ defaults read com.apple.finder ShowExternalHardDrivesOnDesktop
 #### Make them hidden
     $ defaults write com.apple.finder ShowHardDrivesOnDesktop -bool NO
     $ defaults write com.apple.finder ShowRemovableMediaOnDesktop -bool NO
+    $ defaults read com.apple.finder ShowExternalHardDrivesOnDesktop -bool NO
+
 <!--
 
 
