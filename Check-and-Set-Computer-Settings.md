@@ -105,9 +105,10 @@ These are scripts that can be used to check if a machine is set up properly for 
 ## Turn off drives, servers, etc. from appearing on desktop
 #### Check
     $ defaults read com.apple.finder ShowHardDrivesOnDesktop
+    $ defaults read com.apple.finder ShowRemovableMediaOnDesktop
 #### Make them hidden
     $ defaults write com.apple.finder ShowHardDrivesOnDesktop -bool NO
-
+    $ defaults write com.apple.finder ShowRemovableMediaOnDesktop -bool NO
 <!--
 
 
