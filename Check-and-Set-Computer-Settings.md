@@ -67,7 +67,7 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Check...
     $ defaults read /Library/Preferences/com.apple.loginwindow
 #### Set
-    $ defaults write /Library/Preferences/com.apple.loginwindow "autoLoginUser" 'username'
+    $ defaults write /Library/Preferences/com.apple.loginwindow "autoLoginUser" "username"
 
 ## Start-Up Items
 #### Check...
