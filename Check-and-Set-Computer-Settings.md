@@ -5,6 +5,15 @@ These are scripts that can be used to check if a machine is set up properly for 
 
 
 ## Create New User from Apple Remote Desktop
+#### Select the machine and open Manage -> Change Client Settings; then click "Continue"
+#### Check "Set Remote Desktop startup preference: Enabled"; Check "Should the Remote Desktop menu be shown? Show status in the menu bar"; then click "Continue"
+#### Check "Yes, create users" and click "Continue"
+#### Add user and click "Continue"
+#### Check "Set Remote Desktop access mode: Allow access for all local users"; click Privileges...; Check all options EXCEPT "Show when being observed"; click "OK"; Check "Yes, specify access privileges"; click "Continue"
+#### Select your new user and click "Edit"; Check "Set Remote Desktop access for this user: Allow incoming access"; Check "Set privileges to allow this user to:" and make sure everything is check EXCEPT "Show when being observed"; click "OK"; click "Continue"
+#### Check "Set request permission option: Allowed"; Check "Set VNC viewer access: Allowed"; click "Continue"
+#### Don't select any "Set field" options, just click "Continue"
+#### Select "Run this task from: This application"; click "Change"
 
 
 ## Software Updates
