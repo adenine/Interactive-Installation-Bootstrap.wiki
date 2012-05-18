@@ -16,10 +16,18 @@ These are scripts that can be used to check if a machine is set up properly for 
 9.  Select "Run this task from: This application"; click "Change"
 
 ## Find users on remote machine with Apple Remote Desktop
-#### List all the users
-    $ dscl . list /Users | grep -v _
+#### List all the users (as long as the user names do not contain an underscore)
+    $ dscl . list /Users | grep -v "_"
 #### See if a specific user exists
     $ dscl . list /Users | grep SPECIFIC_USER
+
+## Delete a user with Apple Remote Desktop
+#### FIRST STEP: Delete the user account (run as root)
+    $ dscl . delete /Users/USER_TO_DELETE
+#### SECOND STEP: Remove the deleted user's home directory (run as root)
+    $ rm -rf /Users/USER_TO_DELETE
+#### THIRD STEP: Reboot the machine in case the user you just deleted was the logged-in user (run as root)
+    $ shutdown -r now
 
 ## Software Updates
 #### Check them.. 
