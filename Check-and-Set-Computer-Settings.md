@@ -26,7 +26,8 @@ These are scripts that can be used to check if a machine is set up properly for 
     $ dscl . delete /Users/USER_TO_DELETE
 #### SECOND STEP: Remove the deleted user's home directory (run as root)
     $ rm -rf /Users/USER_TO_DELETE
-#### THIRD STEP: Reboot the machine in case the user you just deleted was the logged-in user (run as root)
+#### THIRD STEP: Confirm / Set the Auto-Login user (see Auto-Login below....)
+#### FOURTH STEP: Reboot the machine in case the user you just deleted was the logged-in user (run as root)
     $ shutdown -r now
 
 ## Software Updates
