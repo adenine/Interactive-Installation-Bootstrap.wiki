@@ -15,6 +15,11 @@ These are scripts that can be used to check if a machine is set up properly for 
 8.  Don't select any "Set field" options, just click "Continue"
 9.  Select "Run this task from: This application"; click "Change"
 
+## Find users on remote machine with Apple Remote Desktop
+#### List all the users
+    $ dscl . list /Users | grep -v _
+#### See if a specific user exists
+    $ dscl . list /Users | grep SPECIFIC_USER
 
 ## Software Updates
 #### Check them.. 
