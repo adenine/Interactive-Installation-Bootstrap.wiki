@@ -70,6 +70,22 @@ These are scripts that can be used to check if a machine is set up properly for 
     $ systemsetup -setallowpowerbuttontosleepcomputer off
     $ systemsetup -setrestartpowerfailure on    
 
+## Power Cycling (Auto shutdown / sleep / wake)
+#### Check the current settings
+    $ pmset -g sched
+#### Set up a recurring event format
+    $ pmset repeat TYPE DAYS TIME
+###### TYPE: sleep, wake, poweron, shutdown, or wakeorpoweron
+###### DAYS: a subset of MTWRFSU
+###### TIME: hh:mm:ss on a 24-hour clock
+#### EXAMPLE: Power on everyday at 6am
+      $ pmset repeat wakeorpoweron MTWRFSU 06:00:00
+#### EXAMPLE: Power off everyday at midnight
+#### Remove a repeating schedule
+    $ pmselt repeat cancel
+
+#### For more information on this: http://www.macos.utah.edu/documentation/administration/pmset.html#three
+
 ## Auto-Login
 #### Check...
     $ defaults read /Library/Preferences/com.apple.loginwindow
