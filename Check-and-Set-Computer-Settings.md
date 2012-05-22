@@ -46,6 +46,12 @@ These are scripts that can be used to check if a machine is set up properly for 
     $ scutil --set LocalHostName new_hostname
     $ scutil --set ComputerName new_hostname
     
+## Bluetooth
+#### Disable (setting maintained even after reboot) -- requires reboot
+    $ sudo launchctl unload -w /System/Library/Preferences/com.apple.blued.plist
+#### Enable
+    $ sudo launchctl load -wF /System/Library/Preferences/com.apple.blued.plist
+
 ## Sleep
 #### Check them..
     $ systemsetup -getsleep 
