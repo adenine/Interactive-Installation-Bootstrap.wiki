@@ -73,14 +73,17 @@ These are scripts that can be used to check if a machine is set up properly for 
 ## Power Cycling (Auto shutdown / sleep / wake)
 #### Check the current settings
     $ pmset -g sched
-#### Set up a recurring event format
+#### Set up a recurring event format (note that this overwrites any previous repeating settings, so if you want a shutdown and a startup, you need to specify both of those within ONE pmset command [see EXAMPLE 3 below])
     $ pmset repeat TYPE DAYS TIME
 ###### TYPE: sleep, wake, poweron, shutdown, or wakeorpoweron
 ###### DAYS: a subset of MTWRFSU
 ###### TIME: hh:mm:ss on a 24-hour clock
-#### EXAMPLE: Power on everyday at 6am
-      $ pmset repeat wakeorpoweron MTWRFSU 06:00:00
-#### EXAMPLE: Power off everyday at midnight
+#### EXAMPLE 1: Power on everyday at 6am
+    $ pmset repeat wakeorpoweron MTWRFSU 06:00:00
+#### EXAMPLE 2: Power off everyday at midnight
+    $ pmset repeat shutdown MTWRFSU 00:00:00
+#### EXAMPLE 3: Power on everyday at 6am and power off everyday at midnight
+    $ pmset repeat shutdown MTWRFSU 00:00:00 wakeorpoweron MTWRFSU 06:00:00
 #### Remove a repeating schedule
     $ pmselt repeat cancel
 
