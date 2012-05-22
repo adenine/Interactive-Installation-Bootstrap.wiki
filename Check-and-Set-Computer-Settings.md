@@ -87,7 +87,7 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Remove a repeating schedule
     $ pmselt repeat cancel
 
-#### For more information on this: http://www.macos.utah.edu/documentation/administration/pmset.html#three
+#### For more information on power cycling: http://www.macos.utah.edu/documentation/administration/pmset.html#three
 
 ## Auto-Login
 #### Check...
