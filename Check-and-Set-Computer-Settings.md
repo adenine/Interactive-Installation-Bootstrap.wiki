@@ -75,6 +75,7 @@ These are scripts that can be used to check if a machine is set up properly for 
     $ defaults read /Library/Preferences/com.apple.loginwindow
 #### Set
     $ defaults write /Library/Preferences/com.apple.loginwindow "autoLoginUser" "username"
+###### This also requires the password for the autologin user to be obfuscated and stored in /private/etc/kcpassword.  See the basecamp page for Mountain View for instructions on how to use the python script that was uploaded there for obfuscating the password.
 
 ## Start-Up Items
 #### Check...
