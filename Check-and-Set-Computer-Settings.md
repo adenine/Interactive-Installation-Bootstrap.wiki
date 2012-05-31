@@ -85,7 +85,7 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### EXAMPLE 3: Power on everyday at 6am and power off everyday at midnight
     $ pmset repeat shutdown MTWRFSU 00:00:00 wakeorpoweron MTWRFSU 05:00:00
 #### Remove a repeating schedule
-    $ pmselt repeat cancel
+    $ pmset repeat cancel
 
 #### For more information on power cycling: http://www.macos.utah.edu/documentation/administration/pmset.html#three
 
