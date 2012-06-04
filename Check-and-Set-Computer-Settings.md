@@ -48,9 +48,9 @@ These are scripts that can be used to check if a machine is set up properly for 
     
 ## Bluetooth
 #### Disable (setting maintained even after reboot) -- requires reboot
-    $ sudo launchctl unload -w /System/Library/Preferences/com.apple.blued.plist
+    $ sudo launchctl unload -w /System/Library/LaunchDaemons/com.apple.blued.plist
 #### Enable
-    $ sudo launchctl load -wF /System/Library/Preferences/com.apple.blued.plist
+    $ sudo launchctl load -wF /System/Library/LaunchDaemons/com.apple.blued.plist
 
 ## Sleep
 #### Check them..
