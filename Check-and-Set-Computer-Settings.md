@@ -56,6 +56,12 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Enable
     $ sudo launchctl load -wF /System/Library/LaunchDaemons/com.apple.blued.plist
 
+## Wifi
+#### Disable wifi
+    $ networksetup -setairportpower airport off
+#### Enable wifi
+    $ networksetup -setairportpower airport on
+
 ## Sleep
 #### Check them..
     $ systemsetup -getsleep 
