@@ -131,7 +131,7 @@ These are scripts that can be used to check if a machine is set up properly for 
 #### Check it
     $ defaults read com.apple.dock autohide
 #### Set it
-    $ defaults write com.apple.dock autohide -bool true
+    $ defaults write com.apple.dock autohide -bool YES
     $ killall Dock
 
 ## Disable dashboard
