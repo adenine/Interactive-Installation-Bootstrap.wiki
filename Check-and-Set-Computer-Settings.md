@@ -48,6 +48,10 @@ These are scripts that can be used to check if a machine is set up properly for 
     
 ## Bluetooth
 #### Disable (setting maintained even after reboot) -- requires reboot
+###### First turn off Bluetooth
+    $ defaults write /Library/Preferences/com.apple.Bluetooth.plist ControllerPowerState -bool NO
+    $ killall blued
+###### Now prevent it from starting up on boot
     $ sudo launchctl unload -w /System/Library/LaunchDaemons/com.apple.blued.plist
 #### Enable
     $ sudo launchctl load -wF /System/Library/LaunchDaemons/com.apple.blued.plist
