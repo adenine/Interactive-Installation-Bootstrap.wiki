@@ -5,7 +5,7 @@ These are scripts that can be used to check if a machine is set up properly for 
 
 ## Enabling Apple Remote Desktop if SSH is enabled
 1. SSH into the machine
-2. sudo /System/Library/CoreServices/RemoteManagement/ARDAgent.app/Contents/Resources/kickstart -activate -configure -access -on -clientopts -setvnclegacy -vnclegacy yes -clientopts -setvncpw -vncpw mypasswd -restart -agent -privs -all
+2. ```$ sudo /System/Library/CoreServices/RemoteManagement/ARDAgent.app/Contents/Resources/kickstart -activate -configure -access -on -clientopts -setvnclegacy -vnclegacy yes -clientopts -setvncpw -vncpw mypasswd -restart -agent -privs -all```
 * If ssh is not enabled, proceed with the next entry
 
 ## Create New User from Apple Remote Desktop
