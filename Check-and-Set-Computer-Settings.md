@@ -3,6 +3,10 @@ Interactive-Installation-Bootstrap
 
 These are scripts that can be used to check if a machine is set up properly for installation and to setup the correct settings for deployment. They are tested for OSX 10.7 only.
 
+## Enabling Apple Remote Desktop if SSH is enabled
+1. SSH into the machine
+2. ```sudo /System/Library/CoreServices/RemoteManagement/ARDAgent.app/Contents/Resources/kickstart -activate -configure -access -on -clientopts -setvnclegacy -vnclegacy yes -clientopts -setvncpw -vncpw mypasswd -restart -agent -privs -all```
+* If ssh is not enabled, proceed with the next entry
 
 ## Create New User from Apple Remote Desktop
 1.  Select the machine and open Manage -> Change Client Settings; then click "Continue"
