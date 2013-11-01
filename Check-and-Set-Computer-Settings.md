@@ -104,6 +104,52 @@ These are scripts that can be used to check if a machine is set up properly for 
 
 #### For more information on power cycling: http://www.macos.utah.edu/documentation/administration/pmset.html#three
 
+####To force shutdown (not allow applications to hang shutdown)
+set up a cron or launchd job:
+
+####launchd:
+    $ sudo vim /Library/LaunchAgents/me.adenine.forceshutdown.plist
+and paste in the following code to shutdown everyday at 11pm
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>me.adenine.forceshutdown</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>shutdown</string>
+        <string>-h</string>
+        <string>now</string>
+
+    </array>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>23</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+</dict>
+</plist>
+```
+make sure the file has root privileges:
+
+    $ sudo chown root /Library/LaunchAgents/me.adenine.forceshutdown.plist
+and then load it into launchd:
+
+    $ sudo launchctl load /Library/LaunchAgents/me.adenine.forceshutdown.plist
+
+####cron job:
+    $ sudo crontab -e
+and append the following to the file:
+
+    00 23 * * * /sbin/shutdown -h now
+
+force shutdown information gleaned from: http://apple.stackexchange.com/questions/25001/how-can-i-forcibly-shut-down-my-mac-at-an-appointed-time
+
 ## Auto-Login
 #### Check...
     $ defaults read /Library/Preferences/com.apple.loginwindow
