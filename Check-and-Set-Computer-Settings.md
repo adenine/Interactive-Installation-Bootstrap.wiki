@@ -223,7 +223,7 @@ force shutdown information gleaned from: http://apple.stackexchange.com/question
 #### Make them hidden
     $ defaults write com.apple.finder ShowHardDrivesOnDesktop -bool NO
     $ defaults write com.apple.finder ShowRemovableMediaOnDesktop -bool NO
-    $ defaults read com.apple.finder ShowExternalHardDrivesOnDesktop -bool NO
+    $ defaults write com.apple.finder ShowExternalHardDrivesOnDesktop -bool NO
 
 <!--
 
