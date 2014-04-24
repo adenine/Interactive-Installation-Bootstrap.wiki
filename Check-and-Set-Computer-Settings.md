@@ -224,6 +224,15 @@ force shutdown information gleaned from: http://apple.stackexchange.com/question
     $ defaults write com.apple.finder ShowHardDrivesOnDesktop -bool NO
     $ defaults write com.apple.finder ShowRemovableMediaOnDesktop -bool NO
     $ defaults write com.apple.finder ShowExternalHardDrivesOnDesktop -bool NO
+    $ killall Finder
+
+## Turn off Notification Center (OS X 10.8+)
+#### Check
+    $ sudo defaults read /System/Library/LaunchAgents/com.apple.notificationcenterui
+#### Disable
+    $ sudo defaults write /System/Library/LaunchAgents/com.apple.notificationcenterui KeepAlive -bool false
+    $ killall NotificationCenter
+    Restart to take effect
 
 <!--
 
