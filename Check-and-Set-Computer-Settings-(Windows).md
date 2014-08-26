@@ -20,3 +20,78 @@
     * Under Triggers tab click New 
       * Set power schedule (e.g. 12:00 AM daily) and hit OK. 
     * Hit OK again at the next window and your task should be saved in Task Scheduler.
+
+**Software Updates**
+
+Check them..
+
+Disable them...
+
+**Hostname**
+
+Check...
+
+Change...
+
+**Bluetooth**
+
+Disable
+
+Enable
+
+**Wifi**
+Disable
+
+Enable
+
+$ networksetup -setairportpower airport on
+
+**Sleep settings**
+
+Check..
+
+Change...
+
+**Auto-login**
+
+Check...
+
+Change...
+
+**Start-Up Items**
+
+Check...
+
+Add
+
+Delete
+
+**Chrome Auto-Update**
+
+Turn off
+
+Turn on
+
+**Crash Reporting**
+
+Turn off
+
+Turn on
+
+**Hide Start Menu**
+
+Check it
+
+Set it
+
+**Disable Screensavers**
+
+**Check time setting**
+
+**Remote Login**
+
+Check
+
+Turn on
+
+**Turn off drives, servers, etc. from appearing on desktop**
