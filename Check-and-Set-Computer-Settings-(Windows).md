@@ -1,6 +1,6 @@
 # Work in progress... Right now assumes Windows 8+
 
-**Power Settings**
+## **Power Settings**
 * References:
   * [Start and Shutdown Windows automatically](http://lifehacker.com/5831504/how-can-i-start-and-shut-down-my-computer-automatically-every-morning)
 * Auto power on
@@ -21,44 +21,44 @@
       * Set power schedule (e.g. 12:00 AM daily) and hit OK. 
     * Hit OK again at the next window and your task should be saved in Task Scheduler.
 
-**Software Updates**
+## **Software Updates**
 
 Check them..
 
 Disable them...
 
-**Hostname**
+## **Hostname**
 
 Check...
 
 Change...
 
-**Bluetooth**
+## **Bluetooth**
 
 Disable
 
 Enable
 
-**Wifi**
+## **Wifi**
 Disable
 
 Enable
 
 $ networksetup -setairportpower airport on
 
-**Sleep settings**
+## **Sleep settings**
 
 Check..
 
 Change...
 
-**Auto-login**
+## **Auto-login**
 
 Check...
 
 Change...
 
-**Start-Up Items**
+## **Start-Up Items**
 
 Check...
 
@@ -66,32 +66,32 @@ Add
 
 Delete
 
-**Chrome Auto-Update**
+## **Chrome Auto-Update**
 
 Turn off
 
 Turn on
 
-**Crash Reporting**
+## **Crash Reporting**
 
 Turn off
 
 Turn on
 
-**Hide Start Menu**
+## **Hide Start Menu**
 
 Check it
 
 Set it
 
-**Disable Screensavers**
+## **Disable Screensavers**
 
-**Check time setting**
+## **Check time setting**
 
-**Remote Login**
+## **Remote Login**
 
 Check
 
 Turn on
 
-**Turn off drives, servers, etc. from appearing on desktop**
+## **Turn off drives, servers, etc. from appearing on desktop**
