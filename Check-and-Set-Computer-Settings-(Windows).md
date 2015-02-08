@@ -23,9 +23,7 @@
 
 ## **Software Updates**
 
-Check them..
-
-Disable them...
+http://windows.microsoft.com/en-us/windows/turn-automatic-updating-on-off#turn-automatic-updating-on-off=windows-8
 
 ## **Hostname**
 
@@ -43,8 +41,6 @@ Enable
 Disable
 
 Enable
-
-$ networksetup -setairportpower airport on
 
 ## **Sleep settings**
 
