@@ -25,6 +25,14 @@
 
 http://windows.microsoft.com/en-us/windows/turn-automatic-updating-on-off#turn-automatic-updating-on-off=windows-8
 
+## **Boot into Desktop**
+* right-click the desktop taskbar and select Properties
+* Click the Navigation tab and use the options here to configure Windows 8.1 to  boot to the desktop
+  * Also disable the app switcher and charms hot corners
+[](!http://cdn.makeuseof.com/wp-content/uploads/2013/11/1-windows-8-desktop-settings-2.png?84ec63)
+
+* via: http://www.makeuseof.com/tag/8-super-windows-8-1-tweaks-for-power-users/
+
 ## **Hostname**
 
 Check...
