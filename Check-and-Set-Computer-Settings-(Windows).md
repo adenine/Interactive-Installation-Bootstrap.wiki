@@ -33,6 +33,13 @@ http://windows.microsoft.com/en-us/windows/turn-automatic-updating-on-off#turn-a
 
 * via: http://www.makeuseof.com/tag/8-super-windows-8-1-tweaks-for-power-users/
 
+## **Disable Notifications**
+* Press the Win+C shortcut on the keyboard. The Charms Bar will appear on the screen.
+* Click the 'Settings' gear icon and click the PC Settings item at the bottom of the screen.
+* Go to PC Settings -> Notifications section, if you are in Windows 8 RTM, or PC Settings Search and Apps -> Notifications in case of Windows 8.1
+* Turn off all 'Show X notifications' options
+* via: http://winaero.com/blog/how-to-disable-metro-toast-notifications-on-the-desktop/
+
 ## **Hostname**
 
 Check...
